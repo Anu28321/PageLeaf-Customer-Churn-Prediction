@@ -34,6 +34,30 @@ The project uses the PageLeaf subscription dataset containing 800 fictional cust
 Logistic Regression
 
 ## Model Evaluation
+## Task 03 – Model Comparison and Tuning
+
+### Objective
+To compare different machine learning models and identify a suitable model for customer churn prediction.
+
+### Models Used
+- Logistic Regression
+- Decision Tree
+- Random Forest
+- Tuned Random Forest
+
+### Techniques
+- 5-Fold Stratified Cross-Validation
+- Grid Search Hyperparameter Tuning
+- Train-Test Split (80:20)
+
+### Evaluation Metrics
+- Precision
+- Recall
+- F1 Score
+- ROC-AUC
+
+### Conclusion
+The models were compared using evaluation metrics and cross-validation. Hyperparameter tuning was performed using Grid Search to identify improved Random Forest settings. The final model selection was based on the observed evaluation results.
 The notebook contains the evaluation results and comparison with the baseline model.
 
 ## Conclusion
